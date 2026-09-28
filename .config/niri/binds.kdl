@@ -23,6 +23,7 @@ binds {
     Mod+T                { toggle-window-floating; }
     Mod+M                { maximize-column; }
     Mod+F                { fullscreen-window; }
+    Mod+R                { switch-preset-column-width; }
     
     Mod+H                { focus-column-left; }
     Mod+J                { focus-workspace-down; }
