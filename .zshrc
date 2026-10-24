@@ -40,3 +40,6 @@ fi
 
 # pomotui
 export PATH="/home/fedi41/.pomotui/bin:$PATH"
+
+# terminal-wakatime setup
+eval "$(terminal-wakatime init)"

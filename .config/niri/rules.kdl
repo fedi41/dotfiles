@@ -4,13 +4,18 @@
 window-rule {
     geometry-corner-radius 10
     clip-to-geometry true
+
+    background-effect {
+        blur true
+    }
 }
 
 window-rule {
-    match app-id="firefox"
-    match app-id="Code"
-    match app-id="dev.zed.Zed"
-    open-maximized true
+    match app-id="ghostty"
+
+    background-effect {
+        blur true
+    }
 }
 
 window-rule {
@@ -18,14 +23,3 @@ window-rule {
     draw-border-with-background false
 }
 
-window-rule {
-    match app-id="org.gnome.Calculator"
-    match app-id="com.saivert.pwvucontrol"
-    match app-id="Alacritty" title="Updater"
-    match app-id="Alacritty" title="nmtui"
-    match app-id="Alacritty" title="Wallpaper Selector"
-    open-floating true
-    shadow {
-        on
-    }
-}

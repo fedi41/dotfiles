@@ -5,8 +5,8 @@ binds {
     Mod+W           { spawn-sh "python ~/Documents/wallfliper/main.py"; }
     Mod+E           { spawn-sh "nautilus"; }
     Mod+Backspace   { spawn-sh "killall niri"; }
-    Mod+C           { spawn-sh "cliphist list | fuzzel --dmenu --config ~/.config/fuzzel/clipboard.ini | cliphist decode | wl-copy"; }
     Mod+D           { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+S           { spawn-sh "noctalia msg bar-toggle"; }
     // Backlight and Audio
     XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "brightnessctl set +5%" ; }
     XF86MonBrightnessDown allow-when-locked=true { spawn-sh "brightnessctl set 5%-" ; }
@@ -21,9 +21,11 @@ binds {
     // Windows and Columns
     Mod+Q                { close-window; }
     Mod+T                { toggle-window-floating; }
-    Mod+M                { maximize-column; }
-    Mod+F                { fullscreen-window; }
+    Mod+M                { maximize-column; } 
+    Mod+Shift+F          { fullscreen-window; }
+    Mod+F                { maximize-window-to-edges; }
     Mod+R                { switch-preset-column-width; }
+    Mod+G                { center-window; }
     
     Mod+H                { focus-column-left; }
     Mod+J                { focus-workspace-down; }
@@ -79,6 +81,8 @@ binds {
 
     // Screenshots
     Print       { screenshot; }
-    Ctrl+Print  { screenshot-window; }
-    Shift+Print { screenshot-screen; }
+    Mod+C  { screenshot-window; }
+    Mod+Shift+C { screenshot-screen; }
+    // shutdown
+    Mod+Shift+Escape { spawn-sh "systemctl poweroff"; }
 }

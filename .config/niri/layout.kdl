@@ -1,15 +1,12 @@
-// Settings that influence how windows are positioned and sized.
-// Find more information on the wiki:
-// https://yalter.github.io/niri/Configuration:-Layout
 layout {
     gaps 15
     struts {
-        left 20
-        right 20
-        top 20
-        bottom 20
+        left 0
+        right 0
+        top 0
+        bottom 0
     }    
-    center-focused-column "never"
+    center-focused-column "always"
     preset-column-widths {
         proportion 0.33333
         proportion 0.5
@@ -24,12 +21,13 @@ layout {
     }
     default-column-width { proportion 0.5; }
     focus-ring {
-        width 2
+        width 1
         active-color "#d8dadd"
         inactive-color "#0b0b0c"
     }
     border {
         off
     }
+
     background-color "transparent"
 }
