@@ -1,9 +1,9 @@
 
 // These are the default values:
 blur {
-    // off
-    passes 2
-    offset 1
-    noise 0.02
-    saturation 1.7
+    
+    passes 3
+    offset 2.5
+    noise 0.04
+    saturation 1.5
 }

@@ -1,2 +1,12 @@
 [shell]
 polkit_agent = true
+
+[idle.behavior.lock]
+enabled = true
+timeout = 300
+action = "lock"
+
+[idle.behavior.sleep]
+enabled = true
+timeout = 600
+action = "suspend"

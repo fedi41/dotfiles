@@ -3,8 +3,10 @@
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Input
 input {
     keyboard {
+        repeat-delay 250 
+        repeat-rate 35
         xkb {
-            layout "us"
+            options "compose:ralt"
         }
     }
     touchpad {

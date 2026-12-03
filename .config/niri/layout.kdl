@@ -1,12 +1,15 @@
 layout {
-    gaps 15
+    gaps 10
     struts {
         left 0
         right 0
         top 0
         bottom 0
     }    
-    center-focused-column "always"
+
+    center-focused-column "never"
+    always-center-single-column
+
     preset-column-widths {
         proportion 0.33333
         proportion 0.5

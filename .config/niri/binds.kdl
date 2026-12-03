@@ -4,7 +4,7 @@ binds {
     Mod+B           { spawn-sh "zen-browser"; }
     Mod+W           { spawn-sh "python ~/Documents/wallfliper/main.py"; }
     Mod+E           { spawn-sh "nautilus"; }
-    Mod+Backspace   { spawn-sh "killall niri"; }
+    //Mod+Backspace   { spawn-sh "killall niri"; }
     Mod+D           { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+S           { spawn-sh "noctalia msg bar-toggle"; }
     // Backlight and Audio
